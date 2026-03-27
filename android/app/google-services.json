@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "526897017483",
+    "project_id": "yuviyoyage",
+    "storage_bucket": "yuviyoyage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526897017483:android:45de522f052d8a32921a8e",
+        "android_client_info": {
+          "package_name": "com.yuvivoyage.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwXvs5iOQxwDmkFuc0dE4lyDwjB-NLtQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
